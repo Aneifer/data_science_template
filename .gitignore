@@ -1,8 +1,9 @@
 # General
 .DS_Store
-# data folder
-
-data/
+# data folder: keep the structure, never the data itself
+data/**
+!data/*/
+!data/**/.gitkeep
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
@@ -78,9 +79,6 @@ target/
 # Jupyter Notebook
 .ipynb_checkpoints
 
-# pyenv
-.python-version
-
 # celery beat schedule file
 celerybeat-schedule
 
@@ -109,6 +107,13 @@ venv.bak/
 # mypy
 .mypy_cache/
 
+# ruff
+.ruff_cache/
+
 # secrets
 secrets.sh
 secrets.py
+
+# local settings
+conf/local/*
+!conf/local/.gitkeep
