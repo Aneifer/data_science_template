@@ -2,6 +2,8 @@
 
 A starting point for data science projects in Python: a clear folder structure, tested code and a notebook that avoids common mistakes.
 
+Updated: December 2026
+
 ## Start a new project
 
 1. On GitHub, choose **Use this template**, or clone this repository.
